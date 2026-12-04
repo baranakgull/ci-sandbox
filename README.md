@@ -3,6 +3,12 @@
 Test repository for the shared CI workflows in [baranakgull/.github](https://github.com/baranakgull/.github).
 It holds the smallest possible Python project, so changes to the shared workflows can be tried here before other repositories use them.
 
+## Start a new project from this template
+
+1. On GitHub, click **Use this template → Create a new repository**.
+2. Replace `app/` and `tests/` with your code. For a Node project, point `.github/workflows/ci.yml` at `node-ci.yml` instead of `python-ci.yml` and change the Dependabot ecosystem to `npm`.
+3. Add the `main-koruma` branch ruleset (templates do not copy rulesets): no deletion, no force push, pull request required, the `ci / Tests`, `ci / Lint` and `ci / Security` checks required, signed commits required.
+
 ## What is here
 
 | Path | Purpose |
